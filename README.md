@@ -1,27 +1,38 @@
 # Beyond the Badge
-Yannan (Mike) Zhu — exhibition prototype, 2 December 2026.
+Yannan (Mike) Zhu — interactive exhibition website.
 
-## Use
-Open dist/index.html directly, or serve the dist folder. No package install, backend, API key or build step is needed. Upload the contents of dist to a GitHub Pages repository root if using Pages. The Sites deployment is a private review copy until audience settings are deliberately changed. Do not print a visitor QR before verifying a public URL without login.
+## Run or upload
+This is a static HTML, CSS and JavaScript site. No build, installation or API key is needed. Open `dist/index.html` directly or serve `dist` with a local web server. The GitHub ZIP contains the contents of `dist` at its root: upload those files to the repository root, then choose Settings > Pages > Deploy from a branch > main > / (root).
 
-## Features
-Brooklyn ticket-price opening; game introduction; independent guess/reveal; normalized 1,000-dot rank population; tier selector and original-share bars; match-time calculator; local unsaved reflection; start-over reset. CSV snapshots ship alongside the page.
+## This update
+- USD seating screenshot and three directly displayed prices; full-size image viewer.
+- Official Summoner’s Rift maps, base/tower tabs and lane-fight video.
+- All ten clickable rank emblems, optional guess and interactive rank distribution.
+- Automatic top-1% close-up for Grandmaster and Challenger.
+- Weekly play calculator and seven-day match visualization, plus total-games mode.
+- Correctly proportioned ending emblem; short source dialog; complete visitor reset.
 
-## Data and scope
-Small public aggregate tables were transcribed from web retrieval and verified against their source tables on 2 December 2026. Direct automated requests to League of Graphs returned HTTP 403; this app does not scrape or claim live data. Sources and scope are visible in the app.
+## Editing
+`dist/index.html` contains copy and layout. `dist/style.css` controls design and responsive layouts. `dist/app.js` contains interactions and the small data tables. CSVs are companion snapshots; if data changes, update both the CSV and the matching JavaScript table. Images and footage are in `dist/assets`; asset provenance is in `assets/CREDITS.txt`.
 
-Rank percentages are rounded and sum to 100.847%. Bar labels retain those original numbers. Dots normalize each share by the sum and use largest-remainder allocation to total 1,000. At the top of the ladder, the grid cannot represent sub-dot proportions; the text retains a numeric percentage. The Diamond+ estimate is approximate (about 45/1,000).
+## Data notes
+The League of Graphs tables were read on 2 December 2026. Rank shares cover North American Soloqueue ranked accounts, not unique people. Rounded percentages sum to 100.847%. Bar labels preserve source values; dot counts normalize by that sum and use largest-remainder allocation. The default grid totals 1,000 accounts. The close-up allocates 100,000 accounts, then shows the highest-ranked 1,000 with a labeled context strip. This makes very small rank shares visible without inflating their proportion. Challenger is about 17 of 100,000; Grandmaster or above is about 57 of 100,000.
 
-Durations are aggregate means from NA Ranked Solo/Duo. Multiplying games by the mean is an estimate, not measured individual playtime or a rank prediction. The source duration page labels patch 16.23 and a recent two-day match window.
+Match durations are North American Ranked Solo/Duo means, patch 16.23, from the source’s two-day window. Weekly time = games per day × days per week × mean match duration. The user controls the schedule; it is not a measured average daily routine. Queueing, champion selection and breaks are outside match duration. The surrender checkbox selects the corresponding source mean.
 
-TicketData prices are historical asking-price metrics for the cheapest pair, expressed per ticket including fees. They are neither official face values, completed transactions nor verified upper-tier seats. The card is editorial, not a screenshot or admission ticket. Selected date observations are provided; no causal explanation for prices is claimed.
+TicketData supplies historical daily US-dollar entry-price observations for November 6–14, 2026: per-ticket asking prices for the cheapest available pair, including fees, with short-lived outliers excluded. They are not completed sales or official face-value prices. The separate creator-supplied screenshot explicitly displays USD. Three selected seat prices were transcribed from that screenshot; its capture date and original post URL are unknown. The website does not equate that screenshot with the dates in the line chart.
 
-The website makes no estimate of NYC player counts. Ranked accounts, event attendees and professionals are different populations. No visitors' responses are sent or stored. No shared-screen phone control is implemented.
+Riot’s FAQ provides the broad worldwide daily-player context. No reliable NYC-specific player count or average daily playtime was established, so neither is presented. Reflection and guesses stay in the current browser session; there is no cross-device vote collection.
 
-## Before exhibition
-Confirm the topic with the instructor, especially whether the NYC Open Data centrality requirement still applies. Test with nonplayers and mobile devices; secure the display and table; print a sourced price hook, fold-over guess cards, 150–200 word wall text and instructions. Confirm a public URL and generate its QR. Keep an offline copy. Save photos of real tests and installation.
+## Exhibition
+The current Sites review copy preserves its existing access settings. Before printing a QR code, confirm that the chosen exhibition URL opens on a signed-out phone. The GitHub Pages copy can be used for the visitor-facing URL. Keep an offline copy as a backup.
 
-
-Seat module: five manually transcribed SGD resale listings from a user-provided screenshot. These are asking prices including fees, not official section prices. Capture date and original post URL remain unknown. Keep SGD separate from the USD historical series.
-
-GitHub Pages: upload the contents of dist to the repository root, then enable Pages from the main branch and root folder. No build or API key is needed. Test the public URL in a signed-out phone browser before printing its QR code.
+## Sources
+- https://www.barclayscenter.com/events/detail/league-of-legends-2026
+- https://www.ticketdata.com/events/138507375
+- https://www.leagueofgraphs.com/rankings/rank-distribution/na
+- https://www.leagueofgraphs.com/stats/game-durations/na
+- https://www.riotgames.com/en/faq
+- https://www.leagueoflegends.com/en-us/how-to-play/
+- https://developer.riotgames.com/docs/lol#ranked-info
+- https://www.riotgames.com/en/press

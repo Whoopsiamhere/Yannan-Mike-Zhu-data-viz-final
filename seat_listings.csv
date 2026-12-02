@@ -1,6 +1,4 @@
-section,row,asking_price,currency,fees,view,source,capture_date
-227,17,1435,SGD,Included,Clear,User-provided resale screenshot,Unknown
-229,10,1922,SGD,Included,Clear,User-provided resale screenshot,Unknown
-202,7,1928,SGD,Included,Limited,User-provided resale screenshot,Unknown
-209,15,1983,SGD,Included,Clear,User-provided resale screenshot,Unknown
-218,18,2059,SGD,Included,Clear,User-provided resale screenshot,Unknown
+section,asking_price,currency,source
+229,1502,USD,Creator-supplied USD seating screenshot
+26,2305,USD,Creator-supplied USD seating screenshot
+8,2573,USD,Creator-supplied USD seating screenshot

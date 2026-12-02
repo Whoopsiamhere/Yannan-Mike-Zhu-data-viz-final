@@ -1,0 +1,12 @@
+Game footage and lane still: Riot Games, How to Play, https://www.leagueoflegends.com/en-us/how-to-play/
+Footage source: https://cmsassets.rgpub.io/sanity/files/dsfx7636/news/9b52333c4284f3e8e95a36981ba76c11820e0ac5.webm
+Rank emblems: Riot Developer Portal, https://static.developer.riotgames.com/docs/lol/ranked-emblems-latest.zip
+Logo: Riot Games Press, https://www.riotgames.com/en/press
+Background art: Riot Games How to Play
+Seat screenshot: supplied by project creator, USD currency visible in the source image. Original post and capture date unknown.
+Independent educational project; not affiliated with Riot Games.
+
+Summoner’s Rift maps: Riot Games, How to Play (official game assets)
+Blue Nexus: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/d79ab89872173d65758e134c07ef0645f7a0e504-3288x2100.png
+Enemy Nexus: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/5bf342fa15ae8a7cc0eda852fdb0361c5d7dcbbf-3288x2100.png
+Turrets: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/351bb454c18a5f55dc1d47ba5674e246bfaa171b-3288x2100.png
